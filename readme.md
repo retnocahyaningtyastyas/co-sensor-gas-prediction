@@ -96,4 +96,4 @@ Through this project, I gained practical experience in:
 
 ## Academic Background
 
-Developed as part of the Introduction to Artificial Intelligence course, Semester 4.
+Developed as part of the Introduction to Artificial Intelligence course, 4th semester
