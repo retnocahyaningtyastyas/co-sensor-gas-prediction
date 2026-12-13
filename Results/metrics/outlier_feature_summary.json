@@ -1,0 +1,176 @@
+{
+  "total": 416153,
+  "valid": 416153,
+  "missing": 0,
+  "q1": 103.0,
+  "q3": 128.0,
+  "iqr": 25.0,
+  "lower": 65.5,
+  "upper": 165.5,
+  "outliers": 21701,
+  "percent": 5.214668643503711,
+  "correlations": {
+    "temperature": 0.35663418578038697,
+    "humidity": 0.13081950797164432,
+    "CO2CosIRValue": 0.6551352173791091,
+    "CO2MG811Value": -0.2524768760358445,
+    "MOX1": -0.4387423109155311,
+    "MOX2": -0.7206365133316394,
+    "MOX3": -0.7153678352811438,
+    "MOX4": -0.7065696189733341
+  },
+  "top10": [
+    {
+      "timestamp": "2020-02-04 12:28:51.158730+01:00",
+      "temperature": "16.97",
+      "humidity": "64.51",
+      "CO2CosIRValue": "94.0",
+      "CO2MG811Value": "421.0",
+      "MOX1": "364.0",
+      "MOX2": "790.0",
+      "MOX3": "725.0",
+      "MOX4": "606.0",
+      "COValue": "918.0"
+    },
+    {
+      "timestamp": "2020-02-04 12:29:09.705907+01:00",
+      "temperature": "16.97",
+      "humidity": "64.51",
+      "CO2CosIRValue": "96.0",
+      "CO2MG811Value": "421.0",
+      "MOX1": "364.0",
+      "MOX2": "791.0",
+      "MOX3": "725.0",
+      "MOX4": "606.0",
+      "COValue": "918.0"
+    },
+    {
+      "timestamp": "2020-02-04 12:29:28.817307+01:00",
+      "temperature": "16.97",
+      "humidity": "64.51",
+      "CO2CosIRValue": "96.0",
+      "CO2MG811Value": "421.0",
+      "MOX1": "364.0",
+      "MOX2": "791.0",
+      "MOX3": "726.0",
+      "MOX4": "608.0",
+      "COValue": "918.0"
+    },
+    {
+      "timestamp": "2020-02-04 12:29:48.830306+01:00",
+      "temperature": "16.97",
+      "humidity": "64.51",
+      "CO2CosIRValue": "98.0",
+      "CO2MG811Value": "421.0",
+      "MOX1": "364.0",
+      "MOX2": "791.0",
+      "MOX3": "728.0",
+      "MOX4": "609.0",
+      "COValue": "918.0"
+    },
+    {
+      "timestamp": "2020-02-04 12:30:08.919494+01:00",
+      "temperature": "16.97",
+      "humidity": "64.51",
+      "CO2CosIRValue": "99.0",
+      "CO2MG811Value": "421.0",
+      "MOX1": "364.0",
+      "MOX2": "791.0",
+      "MOX3": "729.0",
+      "MOX4": "615.0",
+      "COValue": "918.0"
+    },
+    {
+      "timestamp": "2020-02-04 12:30:28.950446+01:00",
+      "temperature": "16.97",
+      "humidity": "64.51",
+      "CO2CosIRValue": "99.0",
+      "CO2MG811Value": "420.0",
+      "MOX1": "364.0",
+      "MOX2": "791.0",
+      "MOX3": "729.0",
+      "MOX4": "619.0",
+      "COValue": "918.0"
+    },
+    {
+      "timestamp": "2019-12-25 00:45:15.399184+01:00",
+      "temperature": "22.86",
+      "humidity": "62.36",
+      "CO2CosIRValue": "517.0",
+      "CO2MG811Value": "454.0",
+      "MOX1": "347.0",
+      "MOX2": "520.0",
+      "MOX3": "474.0",
+      "MOX4": "369.0",
+      "COValue": "733.0"
+    },
+    {
+      "timestamp": "2019-12-25 00:45:35.722743+01:00",
+      "temperature": "22.72",
+      "humidity": "62.77",
+      "CO2CosIRValue": "517.0",
+      "CO2MG811Value": "454.0",
+      "MOX1": "349.0",
+      "MOX2": "521.0",
+      "MOX3": "476.0",
+      "MOX4": "372.0",
+      "COValue": "733.0"
+    },
+    {
+      "timestamp": "2019-12-25 00:45:55.594743+01:00",
+      "temperature": "22.72",
+      "humidity": "62.77",
+      "CO2CosIRValue": "517.0",
+      "CO2MG811Value": "454.0",
+      "MOX1": "349.0",
+      "MOX2": "521.0",
+      "MOX3": "476.0",
+      "MOX4": "372.0",
+      "COValue": "733.0"
+    },
+    {
+      "timestamp": "2019-12-25 00:46:15.588309+01:00",
+      "temperature": "22.72",
+      "humidity": "62.77",
+      "CO2CosIRValue": "517.0",
+      "CO2MG811Value": "454.0",
+      "MOX1": "350.0",
+      "MOX2": "522.0",
+      "MOX3": "476.0",
+      "MOX4": "372.0",
+      "COValue": "733.0"
+    }
+  ],
+  "groups": {
+    "All Sensors": [
+      "temperature",
+      "humidity",
+      "CO2CosIRValue",
+      "CO2MG811Value",
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "MOX Sensors": [
+      "MOX1",
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "Strong Correlation Sensors": [
+      "MOX2",
+      "MOX3",
+      "MOX4"
+    ],
+    "MOX2 Only": [
+      "MOX2"
+    ],
+    "MOX3 Only": [
+      "MOX3"
+    ],
+    "MOX4 Only": [
+      "MOX4"
+    ]
+  }
+}
